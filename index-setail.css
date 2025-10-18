@@ -1,0 +1,158 @@
+/* CARD UTAMA */
+.card {
+  margin: 40px auto;
+  max-width: 600px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 25px 30px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* JUDUL CARD */
+.card h3 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* INPUT FILE */
+.card input[type="file"] {
+  margin-bottom: 20px;
+  padding: 12px;
+  font-size: 15px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 350px;
+  transition: border-color 0.3s ease;
+}
+
+.card input[type="file"]:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* TOMBOL UPLOAD */
+.card button[name="upload_csv"] {
+  font-size: 15px;
+  padding: 12px 35px;
+  cursor: pointer;
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.card button[name="upload_csv"]:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+/* TOMBOL DOWNLOAD CONTOH */
+.download-btn {
+  display: inline-block;
+  text-decoration: none;
+  color: #fff;
+  background-color: #007bff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.download-btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+/* CARD PROSES DATA CSV */
+.box {
+  margin: 30px auto;
+  max-width: 600px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  padding: 20px 25px;
+  text-align: center;
+}
+
+/* TOMBOL PROSES */
+.box button[type="submit"] {
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.box button[type="submit"]:hover {
+  background-color: #2c80b9;
+  transform: scale(1.05);
+}
+
+/* TOMBOL HAPUS DATA */
+.box .btn-danger {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.box .btn-danger:hover {
+  background-color: #b02a37;
+  transform: scale(1.05);
+}
+
+/* INFO DEBUG DATA CSV */
+.csv-info {
+  margin: 20px auto;
+  max-width: 600px;
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  font-size: 14px;
+  color: #333;
+}
+
+.csv-info pre {
+  background: none;
+  border: none;
+  font-size: 13px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* RESPONSIF */
+@media (max-width: 768px) {
+  .card, .box, .csv-info {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .card input[type="file"] {
+    max-width: 100%;
+  }
+
+  .box button,
+  .box .btn-danger {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
